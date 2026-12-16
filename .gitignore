@@ -1,0 +1,11 @@
+# Programa compilado
+*.exe
+*.o
+*.obj
+*.out
+
+# Librerias de SFML copiadas junto al .exe
+*.dll
+
+# Configuracion local de VS Code (tiene rutas de tu computadora)
+.vscode/
