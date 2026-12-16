@@ -558,8 +558,13 @@ private:
     // ---- imágenes ----
     bool cargarTextura(sf::Texture& tex, const string& archivo) {
         streambuf* original = sf::err().rdbuf(nullptr);          // oculta avisos si no existe
+        // streambuf* original = sf::err().rdbuf(nullptr);
         bool ok = tex.loadFromFile("imagenes/" + archivo);
+        // sf::err().rdbuf(original);
         sf::err().rdbuf(original);
+        if (!ok) {
+        cerr << "Fallo al cargar: imagenes/" << archivo << endl;
+        }
         if (ok) {
             tex.setSmooth(true);
             if (!tex.generateMipmap()) { /* si falla, igual se ve bien */ }   // más suave al reducir
