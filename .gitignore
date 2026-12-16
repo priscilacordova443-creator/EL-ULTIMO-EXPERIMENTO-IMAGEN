@@ -8,4 +8,4 @@
 *.dll
 
 # Configuracion local de VS Code (tiene rutas de tu computadora)
-.vscode/
+.vscode/s
